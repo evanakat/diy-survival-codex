@@ -1,0 +1,210 @@
+# First aid
+First aid
+Cardiopulmonary resuscitation
+Tourniquet
+Bleeding
+Wound
+Wound healing
+Dressing (medical)
+Burn
+Bone fracture
+Splint (medicine)
+Joint dislocation
+Sprain
+Concussion
+Shock (circulatory)
+Choking
+Abdominal thrusts
+Recovery position
+Anaphylaxis
+Snakebite
+Hypothermia
+Frostbite
+Heat stroke
+Dehydration
+Oral rehydration therapy
+Altitude sickness
+Drowning
+Poisoning
+Carbon monoxide poisoning
+# Illness and care
+Infection
+Sepsis
+Tetanus
+Cholera
+Typhoid fever
+Dysentery
+Giardiasis
+Malaria
+Rabies
+Influenza
+Pneumonia
+Diarrhea
+Fever
+Antibiotic
+Penicillin
+Paracetamol
+Ibuprofen
+Aspirin
+Antiseptic
+Hygiene
+Hand washing
+Childbirth
+Breastfeeding
+Scurvy
+Malnutrition
+Tooth decay
+# Water and sanitation
+Drinking water
+Water purification
+Portable water purification
+Boiling
+Chlorination
+Solar water disinfection
+Sand filter
+Slow sand filter
+Rainwater harvesting
+Well
+Hand pump
+Solar still
+Latrine
+Pit latrine
+Compost toilet
+Sanitation
+Soap
+# Food and farming
+Agriculture
+Crop rotation
+Companion planting
+Seed saving
+Compost
+Manure
+Irrigation
+Greenhouse
+Potato
+Maize
+Wheat
+Bean
+Squash (plant)
+Domestic rabbit
+Chicken
+Goat
+Beekeeping
+Fishing
+Trapping
+Foraging
+Edible mushroom
+Mushroom poisoning
+Food preservation
+Canning
+Smoking (cooking)
+Drying (food)
+Salting (food)
+Pickling
+Fermentation in food processing
+Botulism
+Root cellar
+Bread
+Sourdough
+Cheese
+# Shelter, fire and tools
+Shelter (building)
+Lean-to
+Log cabin
+Insulation (thermal)
+Fire making
+Campfire
+Bow drill
+Charcoal
+Rocket stove
+Knot
+List of knots
+Bowline
+Rope
+Knife
+Axe
+Saw
+Blacksmith
+Forge
+Welding
+Carpentry
+Brick
+Lime mortar
+Concrete
+Pottery
+Tanning (leather)
+Weaving
+Sewing
+Candle
+# Navigation and weather
+Navigation
+Compass
+Topographic map
+Contour line
+Celestial navigation
+Polaris
+Sundial
+Weather forecasting
+Cloud
+Thunderstorm
+Lightning
+Tornado
+Tropical cyclone
+Flood
+Earthquake
+Tsunami
+Wildfire
+Avalanche
+Blizzard
+# Power and communication
+Electricity
+Ohm's law
+Electric battery
+Lead-acid battery
+Solar panel
+Wind turbine
+Water wheel
+Electric generator
+Electric motor
+Steam engine
+Internal combustion engine
+Wood gas generator
+Biogas
+Radio
+Amateur radio
+Crystal radio
+Antenna (radio)
+Morse code
+Distress signal
+# Science and rebuilding
+Scientific method
+Mathematics
+Geometry
+Trigonometry
+Chemistry
+Periodic table
+Acid
+Base (chemistry)
+Sodium hydroxide
+Ethanol
+Distillation
+Nitrogen fixation
+Haber process
+Metallurgy
+Iron
+Steel
+Copper
+Glass
+Paper
+Printing press
+Microscope
+Germ theory of disease
+Vaccine
+Genetics
+Evolution
+Bridge
+Arch
+Lever
+Pulley
+Screw (simple machine)
+Gear
