@@ -382,4 +382,10 @@ The first screen is an overview with a lettered grid. Find your square, such as 
 - **Testing:** The converter was tested on Wikipedia, a PDF manual, and current and 1961 USGS maps. Maps from the other sources were not tested. Nothing has been tried on a physical board, so convert one of each before a large batch. The case has not been printed. Its board space, screen window and depth match the clackups case, but its button and port openings were placed from photos.
 - **Water and drops:** The case is not sealed or drop-rated.
 - **Safety:** This is a reference, not a replacement for medical care or training. It has no GPS and cannot call for help.
-- **Selling:** This guide is for personal use. Wikipedia text requires credit and the same license, and case files have their own terms.
+- **Selling or sharing loaded cards:** Wikipedia text requires credit and the same license. Manuals, maps and books have their own terms.
+
+## License
+
+The files in this repository are under the [MIT License](LICENSE). Parts of the case follow the clackups design, which is also under the MIT License. Keep its [credit and license](case/NOTICE.md) with any copy of the case files.
+
+The license does not cover the firmware, Wikipedia, manuals, maps or books that this guide links to. Each has its own terms.
