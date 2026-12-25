@@ -38,7 +38,7 @@ The case files are in the [`case`](case) folder. The case was designed for this 
 
 | Extra | Price (USD) | Notes |
 | --- | --- | --- |
-| [SanDisk 32 GB microSD card](https://www.walmart.com/c/kp/sandisk-32gb-microsd) | 16 to 26 | Walmart prices from October 2026. Stay at 32 GB or below, because the board needs a FAT32 card |
+| [SanDisk 32 GB microSD card](https://www.walmart.com/c/kp/sandisk-32gb-microsd) | 16 to 26 | Walmart prices from October 2026. Larger cards, such as 128 GB, should also work, but none has been tested on a real board |
 | 10 W folding solar panel with USB output | 30 to 100 | The low end is an estimate. The [Goal Zero Nomad 10 lists at $99](https://www.treelinereview.com/gearreviews/best-portable-solar-panels) |
 | [3,000 mAh battery, 1.25 mm plug](https://ameridroid.com/products/3-7v-3000mah-103665-lipo-battery-w-jst-1-25-connector) | 8.95 | 65 × 36 × 10 mm. It needs a case 6 mm deeper than this one and M2 × 16 mm screws. Check polarity first |
 | Waterproof pouch | 10 | Estimate. The printed case is not sealed |
@@ -139,7 +139,7 @@ If you use any other battery, compare its red and black wires with the original 
 
 ### 3. Prepare the memory card
 
-The card must be formatted as FAT32. Cards of 32 GB or less normally are, so try yours before you reformat it.
+The card can be formatted as FAT32 or exFAT, because the firmware’s code reads both. New cards normally use one of the two, so try yours before you reformat it. If you bought a larger card, get the 16 GB card from the kit working first.
 
 1. Put the card in the card reader and plug it into your computer.
 2. Copy one EPUB book onto it, for example from Project Gutenberg.
@@ -147,7 +147,7 @@ The card must be formatted as FAT32. Cards of 32 GB or less normally are, so try
 
 **Check:** the book opens. If the card is not detected, reformat it. This erases everything on it, so make sure you select the right card.
 
-- **On a Mac:** open Disk Utility and choose **View → Show All Devices**. Select the card itself, click **Erase**, then pick **MS-DOS (FAT)** and **Master Boot Record**.
+- **On a Mac:** open Disk Utility and choose **View → Show All Devices**. Select the card itself, click **Erase**, then pick **MS-DOS (FAT)** and **Master Boot Record**. For a card over 32 GB, pick **ExFAT** instead of MS-DOS (FAT).
 - **On Windows:** use the SD Memory Card Formatter.
 
 ### 4. Set up the converter
@@ -372,7 +372,7 @@ The first screen is an overview with a lettered grid. Find your square, such as 
 | Computer does not see the board | Hold BOOT while you plug it in. Try another cable, because some only charge |
 | Blank screen or endless restarts | Install the firmware again and accept the erase. The card is not affected |
 | New books are missing | Refresh the Library |
-| Card is not detected | Reformat it as FAT32, or try the card from the kit |
+| Card is not detected | Reformat it as described in step 3, or try the card from the kit |
 | Not enough memory for a dictionary | Build a smaller one with `--titles` |
 | Mac says python is not found, or a module is missing | Run the two lines in step 4 that start with cd and source, then try again |
 | Script cannot find your file | Drag the file onto the terminal window instead of typing its name |
